@@ -2,6 +2,8 @@
 
 > Turning algorithmic patterns into production-ready DevOps tools
 
+> Status: Active
+
 ## 🎯 Overview
 
 This portfolio demonstrates how classic computer science algorithms solve real-world infrastructure and DevOps challenges. Each project transforms a fundamental pattern into a practical, tested, and deployable system.
